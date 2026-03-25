@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8" />
+    <title>Lỗi</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background: #f8f9fa; }
+        .header { background:#343a40; color:#fff; padding: 12px 20px; margin: -40px -40px 20px -40px; }
+        .header a { color: #fff; margin-right: 16px; text-decoration: none; }
+        .container { background:#fff; padding: 20px; box-shadow: 0 0 13px rgba(0,0,0,.06); }
+        .footer { text-align:center; color:#666; margin-top:15px; padding: 12px 0; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+<div class="header">
+    <a th:href="@{/books}">Trang chủ</a>
+    <a th:href="@{/books/new}">Thêm sách</a>
+</div>
+<div class="container">
+    <h1>Lỗi 404 - Không tìm thấy trang</h1>
+    <p th:text="${message}">Trang bạn tìm không tồn tại.</p>
+    <a th:href="@{/books}">Quay lại danh sách sách</a>
+</div>
+<div class="footer">
+    © 2026 Ứng dụng quản lý sách using Thymeleaf
+</div>
+</body>
+</html>
